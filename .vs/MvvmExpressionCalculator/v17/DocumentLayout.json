@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\XIII\\Documents\\MvvmExpressionCalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{863B47FA-F5AA-42F0-814C-2A6EE11600A6}|MvvmExpressionCalculator\\MvvmExpressionCalculator.csproj|c:\\users\\xiii\\documents\\mvvmexpressioncalculator\\mvvmexpressioncalculator\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{863B47FA-F5AA-42F0-814C-2A6EE11600A6}|MvvmExpressionCalculator\\MvvmExpressionCalculator.csproj|solutionrelative:mvvmexpressioncalculator\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863B47FA-F5AA-42F0-814C-2A6EE11600A6}|MvvmExpressionCalculator\\MvvmExpressionCalculator.csproj|c:\\users\\xiii\\documents\\mvvmexpressioncalculator\\mvvmexpressioncalculator\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863B47FA-F5AA-42F0-814C-2A6EE11600A6}|MvvmExpressionCalculator\\MvvmExpressionCalculator.csproj|solutionrelative:mvvmexpressioncalculator\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863B47FA-F5AA-42F0-814C-2A6EE11600A6}|MvvmExpressionCalculator\\MvvmExpressionCalculator.csproj|c:\\users\\xiii\\documents\\mvvmexpressioncalculator\\mvvmexpressioncalculator\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863B47FA-F5AA-42F0-814C-2A6EE11600A6}|MvvmExpressionCalculator\\MvvmExpressionCalculator.csproj|solutionrelative:mvvmexpressioncalculator\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863B47FA-F5AA-42F0-814C-2A6EE11600A6}|MvvmExpressionCalculator\\MvvmExpressionCalculator.csproj|c:\\users\\xiii\\documents\\mvvmexpressioncalculator\\mvvmexpressioncalculator\\viewmodels\\actioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863B47FA-F5AA-42F0-814C-2A6EE11600A6}|MvvmExpressionCalculator\\MvvmExpressionCalculator.csproj|solutionrelative:mvvmexpressioncalculator\\viewmodels\\actioncommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863B47FA-F5AA-42F0-814C-2A6EE11600A6}|MvvmExpressionCalculator\\MvvmExpressionCalculator.csproj|c:\\users\\xiii\\documents\\mvvmexpressioncalculator\\mvvmexpressioncalculator\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863B47FA-F5AA-42F0-814C-2A6EE11600A6}|MvvmExpressionCalculator\\MvvmExpressionCalculator.csproj|solutionrelative:mvvmexpressioncalculator\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{863B47FA-F5AA-42F0-814C-2A6EE11600A6}|MvvmExpressionCalculator\\MvvmExpressionCalculator.csproj|c:\\users\\xiii\\documents\\mvvmexpressioncalculator\\mvvmexpressioncalculator\\models\\expressionevaluatormodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{863B47FA-F5AA-42F0-814C-2A6EE11600A6}|MvvmExpressionCalculator\\MvvmExpressionCalculator.csproj|solutionrelative:mvvmexpressioncalculator\\models\\expressionevaluatormodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\XIII\\Documents\\MvvmExpressionCalculator\\MvvmExpressionCalculator\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "MvvmExpressionCalculator\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\XIII\\Documents\\MvvmExpressionCalculator\\MvvmExpressionCalculator\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "MvvmExpressionCalculator\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T14:46:02.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ActionCommand.cs",
+              "DocumentMoniker": "C:\\Users\\XIII\\Documents\\MvvmExpressionCalculator\\MvvmExpressionCalculator\\ViewModels\\ActionCommand.cs",
+              "RelativeDocumentMoniker": "MvvmExpressionCalculator\\ViewModels\\ActionCommand.cs",
+              "ToolTip": "C:\\Users\\XIII\\Documents\\MvvmExpressionCalculator\\MvvmExpressionCalculator\\ViewModels\\ActionCommand.cs",
+              "RelativeToolTip": "MvvmExpressionCalculator\\ViewModels\\ActionCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T14:45:50.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "C:\\Users\\XIII\\Documents\\MvvmExpressionCalculator\\MvvmExpressionCalculator\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "MvvmExpressionCalculator\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "C:\\Users\\XIII\\Documents\\MvvmExpressionCalculator\\MvvmExpressionCalculator\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "MvvmExpressionCalculator\\ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T14:45:39.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExpressionEvaluatorModel.cs",
+              "DocumentMoniker": "C:\\Users\\XIII\\Documents\\MvvmExpressionCalculator\\MvvmExpressionCalculator\\Models\\ExpressionEvaluatorModel.cs",
+              "RelativeDocumentMoniker": "MvvmExpressionCalculator\\Models\\ExpressionEvaluatorModel.cs",
+              "ToolTip": "C:\\Users\\XIII\\Documents\\MvvmExpressionCalculator\\MvvmExpressionCalculator\\Models\\ExpressionEvaluatorModel.cs",
+              "RelativeToolTip": "MvvmExpressionCalculator\\Models\\ExpressionEvaluatorModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T14:44:39.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\XIII\\Documents\\MvvmExpressionCalculator\\MvvmExpressionCalculator\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MvvmExpressionCalculator\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\XIII\\Documents\\MvvmExpressionCalculator\\MvvmExpressionCalculator\\MainWindow.xaml",
+              "RelativeToolTip": "MvvmExpressionCalculator\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-22T14:43:51.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\XIII\\Documents\\MvvmExpressionCalculator\\MvvmExpressionCalculator\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MvvmExpressionCalculator\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\XIII\\Documents\\MvvmExpressionCalculator\\MvvmExpressionCalculator\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MvvmExpressionCalculator\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T14:43:50.281Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

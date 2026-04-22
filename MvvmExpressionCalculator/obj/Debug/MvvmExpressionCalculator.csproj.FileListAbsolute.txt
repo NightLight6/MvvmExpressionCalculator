@@ -1,0 +1,15 @@
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\bin\Debug\MvvmExpressionCalculator.exe.config
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\bin\Debug\MvvmExpressionCalculator.exe
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\bin\Debug\MvvmExpressionCalculator.pdb
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\obj\Debug\MvvmExpressionCalculator.csproj.AssemblyReference.cache
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\obj\Debug\MainWindow.baml
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\obj\Debug\MainWindow.g.cs
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\obj\Debug\App.g.cs
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\obj\Debug\MvvmExpressionCalculator_MarkupCompile.cache
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\obj\Debug\MvvmExpressionCalculator.g.resources
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\obj\Debug\MvvmExpressionCalculator.Properties.Resources.resources
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\obj\Debug\MvvmExpressionCalculator.csproj.GenerateResource.cache
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\obj\Debug\MvvmExpressionCalculator.csproj.CoreCompileInputs.cache
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\obj\Debug\MvvmExpressionCalculator.exe
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\obj\Debug\MvvmExpressionCalculator.pdb
+C:\Users\XIII\Documents\MvvmExpressionCalculator\MvvmExpressionCalculator\obj\Debug\MvvmExpressionCalculator.exe.config
